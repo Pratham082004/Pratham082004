@@ -1,17 +1,17 @@
 # Hi there, I'm Pratham Patil
 
-Problem Solver | Turning complex ideas into functional software products
+Backend Developer | Building AI-powered software products
 
 ---
 
 ### About Me
 
-- **Focus**: Software Engineering, Machine Learning & Web Development
+- **Focus**: Software Engineering, Backend Development, Generative AI & Machine Learning
 - **Featured Projects**:
-  - **SlideForge**: AI-powered presentation engine converting documents & prompts into PowerPoint decks.
-  - **Lumina RAG**: Retrieval-Augmented Generation system for intelligent document search & contextual AI responses.
-  - **Agro NGO**: Web platform built to support agricultural NGO operations, farmer assistance, and resource management.
-- Currently exploring scalable backend architectures and AI-driven applications.
+  - **Lumina RAG**: Financial document intelligence platform for querying SEC 10-K filings using RAG.
+  - **Sentinel**: Financial fraud investigation platform using graph analysis and AI agents.
+  - **AgroNGO**: Farm-to-consumer platform with machine learning and an AI-powered agricultural assistant.
+- Currently exploring scalable backend architectures, RAG systems, AI agents, and automation.
 
 ---
 
@@ -23,25 +23,27 @@ Problem Solver | Turning complex ideas into functional software products
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 #### AI/ML & Backend
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-121011?style=flat-square&logo=langchain&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-121011?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-FF6F00?style=flat-square)
 
 #### Frontend & Tools
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ---
 
 ### Connect with Me
+
 - **GitHub**: [@Pratham082004](https://github.com/Pratham082004)
-- **LinkedIn**: [Pratham Patil](https://linkedin.com)
+- **LinkedIn**: [Pratham Patil](https://linkedin.com/in/pratham-patil-0116b6304)
+- **Email**: [prathampatil.sit.comp@gmail.com](mailto:prathampatil.sit.comp@gmail.com)
